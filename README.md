@@ -127,6 +127,8 @@ lab-oop/
 ├── index.html
 └── profile.png
 ```
+## Midterm Laboratory Activities
+
 ### Midterm Lab 1: Basic Input-Output/Operators/Escape sequence and Placeholders 
 **File Location:** `midterms/lab1/main.py`
 - Use of print statement
@@ -135,6 +137,8 @@ lab-oop/
 - Use of placeholders with % specifier
 - Type Casting
 
+---
+
 ### Midterm Lab 2: Using Loops and Selection statements 
 **File Location:** `midterms/lab2/main.py`
 - Countdown timer with real-time display
@@ -142,11 +146,15 @@ lab-oop/
 - Time module integration
 - Nested For Loop
 
+---
+
 ### Midterm Lab 3: List Collections
 **File Location:** `midterms/lab3/main.py`
 - Interactive game collection system using list collection 
 - Add, search, remove, and sort operations
 - Menu-driven interface
+
+---
 
 ### Midterm Lab 4: Dictionary Collections
 **File Location:** `midterms/lab4/main.py`
@@ -154,11 +162,15 @@ lab-oop/
 - Order tracking and price calculation
 - Formatted currency output
 
+---
+
 ### Midterm Lab 5: Creating Class and Instantiating Objects
 **File Location:** `midterms/lab5/main.py`->`lab5/testUser.py`
 - Profile creation and management
 - Multiple user storage
 - Unit Testing
+
+---
 
 ### Midterm Lab 6: Constructor Activity
 **File Location:** `midterms/lab6/a/bankAccount.py` -> `midterms/lab6/a/testMoney.py`  
@@ -166,7 +178,86 @@ lab-oop/
 - Class constructors
 - Flexible object creation
 - Unit Testing
-  
+
+---
+&nbsp;&nbsp;&nbsp;&nbsp;
+## Finals Laboratory Activities
+
+### Finals Task 1: Encapsulation
+**File Location:** `finals/finals1/car.py -> finals/finals1/carTesting.py`
+
+- Use of encapsulation principles  
+- Private class attributes  
+- Getter and setter methods  
+- Controlled access to object data  
+- Object testing through separate test file  
+
+---
+
+### Finals Task 2: Inheritance
+**File Location:** `finals/finals2/performer.py -> finals/finals2/test_class.py`
+
+- Use of base (parent) class  
+- Multiple derived (child) classes  
+- Attribute and method inheritance  
+- Code reusability through inheritance  
+- Class testing using driver program  
+
+---
+
+### Finals Task 3: Polymorphism
+**File Location:** `finals/finals3/birds.py -> finals/finals3/testClass.py`
+
+- Use of polymorphism  
+- Method overriding  
+- Same method name with different implementations  
+- Runtime polymorphism demonstration  
+- Object interaction using parent reference  
+
+---
+
+### Finals Task 4: Designing Tkinter GUI using OOP
+**File Location:** `finals/finals4/simpleCalc.py`
+
+- Graphical User Interface (GUI) design using Tkinter  
+- Object-Oriented Programming structure  
+- Event-driven programming  
+- Encapsulation of GUI components  
+- Interactive calculator application  
+
+---
+
+### Finals Task 5: Grading Program using Tkinter
+**File Location:** `finals/finals5/main.py`
+
+- GUI-based grading system  
+- Use of Tkinter widgets  
+- Input validation and computation  
+- Object-oriented program design  
+- User-friendly graphical interface  
+
+---
+
+### Finals Task 6: MySQL and Python CRUD using CLI
+**File Location:** `finals/finals6/main.py`
+
+- MySQL database integration  
+- CRUD operations (Create, Read, Update, Delete)  
+- Command-line interface (CLI) application  
+- SQL script usage for database setup  
+- Python database connectivity  
+
+---
+
+### Finals Task 7: Tkinter CRUD GUI
+**File Location:** `finals/finals7/main.py -> finals/finals7/window.py`
+
+- GUI-based CRUD application  
+- Integration of Tkinter and MySQL  
+- Object-Oriented GUI design  
+- Database connectivity handling  
+- Full CRUD functionality using graphical interface  
+
 ### 👾 FUN FACTS  
 - I dark mode everything  
 - I type faster than I talk  
