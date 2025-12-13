@@ -173,7 +173,7 @@ lab-oop/
 ---
 
 ### Midterm Lab 6: Constructor Activity
-**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab6/a) & [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab6/b)
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab6)
 - Class constructors
 - Flexible object creation
 - Unit Testing
