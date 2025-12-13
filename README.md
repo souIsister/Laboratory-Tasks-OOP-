@@ -33,24 +33,45 @@ A collection of laboratory tasks from Object Oriented Programming using Python.
 lab-oop/
 ├── finals/
 │   ├── finals1/
-│   │   └── main.py
+│   │   ├── Sample Output.pdf
+│   │   ├── car.py
+│   │   └── carTesting.py     
 │   │
 │   ├── finals2/
 │   │   ├── Problem Statement.pdf
-│   │   ├── Sample Output.PNG
+│   │   ├── Sample Output.png
 │   │   ├── dancer.py
 │   │   ├── performer.py
 │   │   ├── singer.py
 │   │   └── test_class.py
 │   │
-│   └── finals3/
-│       ├── Sample Output.PNG
-│       ├── birdCage.py
-│       ├── birds.py
-│       ├── parrot.py
-│       ├── sparrow.py
-│       └── testClass.py
-│
+│   ├── finals3/
+│   │   ├── Sample Output.PNG
+│   │   ├── birdCage.py
+│   │   ├── birds.py
+│   │   ├── parrot.py
+│   │   ├── sparrow.py
+│   │   └── testClass.py
+│   │
+│   ├── finals4/
+│   │   ├── Sample Output.png
+│   │   └── simpleCalc.py
+│   │
+│   ├── finals5/
+│   │   ├── Sample Output.png
+│   │   └── main.py
+│   │
+│   ├── finals6/
+│   │   ├── Sample Outputs.pdf
+│   │   ├── employees.sql
+│   │   └── main.py
+│   │
+│   └── finals7/
+│       ├── Sample Outputs.pdf
+│       ├── connectDB.py
+│       ├── main.py
+│       └── window.py
+│ 
 ├── midterms/
 │   ├── lab1/
 │   │   ├── Problem Statement.pdf
