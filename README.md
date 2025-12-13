@@ -130,7 +130,7 @@ lab-oop/
 ## Midterm Laboratory Activities
 
 ### Midterm Lab 1: Basic Input-Output/Operators/Escape sequence and Placeholders 
-**File Location:** `midterms/lab1`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab1)
 - Use of print statement
 - Use of Escape Sequence
 - Input Operations
@@ -140,7 +140,7 @@ lab-oop/
 ---
 
 ### Midterm Lab 2: Using Loops and Selection statements 
-**File Location:** `midterms/lab2`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab2)
 - Countdown timer with real-time display
 - Dynamic multiplication table generator
 - Time module integration
@@ -149,7 +149,7 @@ lab-oop/
 ---
 
 ### Midterm Lab 3: List Collections
-**File Location:** `midterms/lab3`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab3)
 - Interactive game collection system using list collection 
 - Add, search, remove, and sort operations
 - Menu-driven interface
@@ -157,7 +157,7 @@ lab-oop/
 ---
 
 ### Midterm Lab 4: Dictionary Collections
-**File Location:** `midterms/lab4`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab4)
 - Shopping cart with item dictionary
 - Order tracking and price calculation
 - Formatted currency output
@@ -165,7 +165,7 @@ lab-oop/
 ---
 
 ### Midterm Lab 5: Creating Class and Instantiating Objects
-**File Location:** `midterms/lab5`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab5)
 - Profile creation and management
 - Multiple user storage
 - Unit Testing
@@ -173,17 +173,17 @@ lab-oop/
 ---
 
 ### Midterm Lab 6: Constructor Activity
-**File Location:** `midterms/lab6/a` & `midterms/lab6/b`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab6/a) & [Open Folder](https://github.com/souIsister/lab-oop/tree/main/midterms/lab6/b)
 - Class constructors
 - Flexible object creation
 - Unit Testing
 
 ---
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;
 ## Finals Laboratory Activities
 
 ### Finals Task 1: Encapsulation
-**File Location:** `finals/finals1`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals1)
 - Use of encapsulation principles  
 - Private class attributes  
 - Getter and setter methods  
@@ -193,7 +193,7 @@ lab-oop/
 ---
 
 ### Finals Task 2: Inheritance
-**File Location:** `finals/finals2`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals2)
 - Use of base (parent) class  
 - Multiple derived (child) classes  
 - Attribute and method inheritance  
@@ -203,7 +203,7 @@ lab-oop/
 ---
 
 ### Finals Task 3: Polymorphism
-**File Location:** `finals/finals3`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals3)
 - Use of polymorphism  
 - Method overriding  
 - Same method name with different implementations  
@@ -213,7 +213,7 @@ lab-oop/
 ---
 
 ### Finals Task 4: Designing Tkinter GUI using OOP
-**File Location:** `finals/finals4`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals4)
 - Graphical User Interface (GUI) design using Tkinter  
 - Object-Oriented Programming structure  
 - Event-driven programming  
@@ -223,7 +223,7 @@ lab-oop/
 ---
 
 ### Finals Task 5: Grading Program using Tkinter
-**File Location:** `finals/finals5`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals5)
 - GUI-based grading system  
 - Use of Tkinter widgets  
 - Input validation and computation  
@@ -233,7 +233,7 @@ lab-oop/
 ---
 
 ### Finals Task 6: MySQL and Python CRUD using CLI
-**File Location:** `finals/finals6`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals6)
 - MySQL database integration  
 - CRUD operations (Create, Read, Update, Delete)  
 - Command-line interface (CLI) application  
@@ -243,13 +243,13 @@ lab-oop/
 ---
 
 ### Finals Task 7: Tkinter CRUD GUI
-**File Location:** `finals/finals7`
+**File Location:** [Open Folder](https://github.com/souIsister/lab-oop/tree/main/finals/finals7)
 - GUI-based CRUD application  
 - Integration of Tkinter and MySQL  
 - Object-Oriented GUI design  
 - Database connectivity handling  
 - Full CRUD functionality using graphical interface
-
+---
 ### 👾 FUN FACTS  
 - I dark mode everything  
 - I type faster than I talk  
